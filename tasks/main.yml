@@ -30,7 +30,9 @@
   template:
     src: agent.conf.j2
     dest: /etc/deceptionlogic/agent.conf
-    mode: 0644
+    owner: root
+    group: root
+    mode: '0600'
 
 - name: Enable service deception-agent is started and enabled on boot
   service:

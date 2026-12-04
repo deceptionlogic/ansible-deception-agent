@@ -1,3 +1,5 @@
+> **Archived: no longer maintained; use the agent's auto config instead**
+
 # Example Ansible Playbook for Deception Logic
 
 ## Configuration
